@@ -8,5 +8,7 @@ I can play the coda at **Presto**, but I still sometimes miss a bass note. The p
 - Can I follow the inner voice as the right hand gets louder?
 
 ![My piano practice setup](./piano.jpg)
+### Listen to my practice recording
 
+<audio controls src="./coda.mp3"></audio>
 [Back to Piano Notes](./)
